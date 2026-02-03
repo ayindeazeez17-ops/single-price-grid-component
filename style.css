@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Karla', sans-serif;
+}
+
+body {
+  background-color: hsl(204, 43%, 93%);
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  margin: 90px auto;
+  max-width: 1200px;
+  min-height: 60vh;
+  max-height: 800px;
+  width: 600px;
+  background: hsl(204, 43%, 100%);
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.heading {
+  color: hsl(179, 62%, 38%);
+  margin: 30px;
+}
+
+.sub-heading {
+  color: hsl(71, 83%, 54%);
+  font-weight: 700;
+  margin: 10px 30px;
+}
+
+.details p {
+  color: hsl(218, 22%, 67%);
+  font-size: 14px;
+  height: 20px;
+  margin: 0 30px;
+}
+
+.signup-container {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  height: 250px;
+  margin-top: 30px;
+}
+
+.monthly-subscription {
+  background-color: hsl(179, 62%, 43%);
+  flex: 1;
+  padding: 30px;
+  color: hsl(204, 43%, 100%);
+}
+
+.monthly-subscription p {
+  font-size: 15px;
+}
+
+.why-us {
+  flex: 1;
+  background-color: hsl(179, 62%, 46%);
+  padding: 30px;
+}
+
+.price-per-month {
+  display: flex;
+  gap: 1rem;
+  margin: 20px 0 10px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(218, 22%, 80%);
+}
+
+button {
+  background-color: hsl(71, 73%, 54%);
+  margin-top: 30px;
+  text-align: center;
+  height: 50px;
+  width: 100%;
+  place-content: center;
+  border-radius: 5px;
+  color: hsl(204, 43%, 100%);
+  border: none;
+  font-size: 16px;
+  box-shadow: 5px 10px 15px grey;
+}
+
+h3 {
+  color: hsl(204, 63%, 100%);
+  margin-bottom: 20px;
+}
+
+li {
+  list-style-type: none;
+  color: hsl(204, 43%, 88%);
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 350px;
+    background: hsl(204, 43%, 100%);
+    border-radius: 10px;
+    box-sizing: border-box;
+  }
+
+  br {
+    display: none;
+  }
+
+  .signup-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+    height: 500px;
+  }
+
+  .monthly-subscription {
+    margin-top: 30px;
+  }
+}
